@@ -1,4 +1,4 @@
-![Diaronlapiredcoalgold Ore](https://puu.sh/DWYmI/4d0022f069.png)
+![Diaronlapiredcoalgold Ore](https://puu.sh/DWYKG/cd1d89f42d.png)
 
 # Diaronlapiredcoalgold Ore
 
